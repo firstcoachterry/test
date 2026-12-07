@@ -12,7 +12,7 @@ import tree_and_roots
 import drone
 import fungus
 import planting
-import keystone
+import keystickseed
 
 
 async def exit(robot: robot_settings.Robot):
@@ -31,7 +31,7 @@ RUNS = [
   drone.go,
   house.go,
   fungus.go,
-  keystone.go,
+  keystickseed.go,
   planting.go
 ]
 
