@@ -10,12 +10,10 @@ import robot_settings
 async def go(robot: robot_settings.Robot):
   """Addresses Mission 3.b"""
   robot.drive.reset()
-  robot.drive.settings(300)
+  robot.drive.settings(400)
   robot.right_attachment_motor.run_until_stalled(200)
   await robot.drive.straight(300)
-  await robot.drive.straight(-300)
-  await robot.drive.straight(5)
-  #await robot.drive.straight(85)
+  await robot.drive.straight(-295)
   await robot.drive.turn(47.5)
   await robot.drive.straight(425)
   await robot.right_attachment_motor.run_until_stalled(-500)
