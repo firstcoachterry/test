@@ -34,7 +34,8 @@ async def go(robot: robot_settings.Robot):
   await robot.drive.straight(100)
   await robot.drive.turn(angle=45)
   robot.drive.settings(600)
-  await robot.drive.straight(500)
+  robot.left_attachment_motor.run_angle(speed=700, rotation_angle=100)
+  await robot.drive.straight(600)
 
 
 
