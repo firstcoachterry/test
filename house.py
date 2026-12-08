@@ -10,6 +10,11 @@ import robot_settings
 async def go(robot: robot_settings.Robot):
   """ Runs mission 15"""
   robot.drive.reset(0)
+#  await robot.drive.straight(-75)
+#  await robot.drive.turn(45)
+#  robot.drive.settings(straight_speed=500)
+#  await robot.drive.straight(-750)
+# return
   robot.left_attachment_motor.reset_angle(0)
   robot.drive.settings(straight_speed=300)
   robot.left_attachment_motor.run_until_stalled(-250)
@@ -28,8 +33,8 @@ async def go(robot: robot_settings.Robot):
   await robot.left_attachment_motor.run_until_stalled(250)
   await robot.drive.straight(-75)
   await robot.drive.turn(45)
-  robot.drive.settings(straight_speed=500)
-  await robot.drive.straight(-750)
+  robot.drive.settings(straight_speed=300)
+  await robot.drive.straight(-300)
 
 if __name__ == "__main__":
   run_task(go(robot_settings.Robot()))

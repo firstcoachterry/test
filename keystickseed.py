@@ -12,7 +12,7 @@ async def go(robot: robot_settings.Robot):
   robot.drive.settings(400)
   await robot.drive.straight(725, Stop.HOLD)
   robot.drive.settings(straight_speed=250)
-  await robot.drive_until_color(250, True, False)
+  await robot.drive_until_color(speed=250, left=True, right=False)
   await robot.drive.turn(angle=30)
   await robot.drive.straight(145)
   await robot.right_attachment_motor.run_angle(speed=700, rotation_angle=-200)
@@ -34,7 +34,8 @@ async def go(robot: robot_settings.Robot):
   await robot.drive.straight(100)
   await robot.drive.turn(angle=45)
   robot.drive.settings(600)
-  await robot.drive.straight(500)
+  robot.left_attachment_motor.run_angle(speed=700, rotation_angle=100)
+  await robot.drive.straight(600)
 
 
 
