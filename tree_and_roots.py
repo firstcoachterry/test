@@ -35,8 +35,6 @@ async def go(robot: robot_settings.Robot):
   await robot.right_attachment_motor.run_until_stalled(speed=-1000, duty_limit=40)
   robot.right_attachment_motor.run_angle(speed=1000, rotation_angle=90)
   await robot.drive.straight(130)
-  await robot.drive.turn(-15)
-  await robot.drive.turn(15)
   robot.right_attachment_motor.run_angle(speed=300, rotation_angle=175)
   await wait(500)
   await robot.right_attachment_motor.run_angle(speed=300, rotation_angle=150)
