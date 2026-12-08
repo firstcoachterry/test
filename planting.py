@@ -11,7 +11,7 @@ async def go(robot: robot_settings.Robot):
   """ Runs mission 14"""
   robot.drive.reset(0)
   robot.right_attachment_motor.reset_angle(0)
-  robot.drive.settings(straight_speed=(300))
+  robot.drive.settings(straight_speed=(550))
   await robot.drive.straight(270)
   """lowers attachment"""
   #robot.drive.settings(straight_speed=(150))
@@ -19,7 +19,7 @@ async def go(robot: robot_settings.Robot):
   await wait(100)
   """Shakes the Box"""
   robot.drive.settings(500)
-  await robot.drive.straight(-500)
+  await robot.drive.straight(-600)
   """Returns Robot"""
   
 
