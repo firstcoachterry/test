@@ -12,7 +12,7 @@ async def go(robot: robot_settings.Robot):
   robot.drive.reset(0)
   robot.right_attachment_motor.reset_angle(0)
   robot.drive.settings(straight_speed=(550))
-  await robot.drive.straight(270)
+  await robot.drive.straight(360)
   """lowers attachment"""
   #robot.drive.settings(straight_speed=(150))
   """Slows Robot"""
