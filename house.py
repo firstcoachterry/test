@@ -37,8 +37,8 @@ async def go(robot: robot_settings.Robot):
   await robot.drive.straight(-70)
   await robot.right_attachment_motor.run_angle(speed=1000, rotation_angle=180)
   await robot.drive.turn(45)
-  robot.drive.settings(straight_speed=300)
-  await robot.drive.straight(-300)
+  robot.drive.settings(straight_speed=500)
+  await robot.drive.straight(-750)
 
 if __name__ == "__main__":
   run_task(go(robot_settings.Robot()))
